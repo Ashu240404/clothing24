@@ -1,0 +1,399 @@
+/* =========================
+   VOGUE ANIMATIONS
+========================= */
+
+.page.active {
+    animation: pageIn .45s ease;
+}
+
+@keyframes pageIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Navbar */
+
+.logo {
+    transition:
+        transform .3s ease,
+        letter-spacing .3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+    letter-spacing: 4px;
+}
+
+nav button {
+    transition:
+        color .3s ease,
+        transform .3s ease;
+}
+
+nav button:hover {
+    color: #b58a62;
+    transform: translateY(-2px);
+}
+
+.cart-button {
+    transition:
+        transform .25s ease,
+        background .3s ease,
+        box-shadow .3s ease;
+}
+
+.cart-button:hover {
+    background: #b58a62;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(181,138,98,.3);
+}
+
+/* Hero */
+
+.hero-text {
+    animation: heroText .8s ease;
+}
+
+@keyframes heroText {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.hero-image {
+    animation: heroImage .9s ease;
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease;
+}
+
+@keyframes heroImage {
+    from {
+        opacity: 0;
+        transform: translateX(40px) scale(.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+.hero-image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 30px 55px rgba(0,0,0,.2);
+}
+
+/* Shop button */
+
+.shop-btn {
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        background .25s ease;
+}
+
+.shop-btn:hover {
+    background: #b58a62;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(0,0,0,.2);
+}
+
+.shop-btn:active {
+    transform: scale(.97);
+}
+
+/* Categories */
+
+.category {
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease,
+        filter .4s ease;
+}
+
+.category:hover {
+    transform:
+        translateY(-10px)
+        scale(1.02);
+
+    box-shadow:
+        0 20px 35px rgba(0,0,0,.2);
+
+    filter: brightness(1.1);
+}
+
+/* Products */
+
+.product {
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+.product:hover {
+    transform:
+        translateY(-8px);
+
+    box-shadow:
+        0 18px 35px rgba(0,0,0,.14);
+}
+
+.product-img {
+    transition:
+        transform .5s ease,
+        filter .5s ease;
+}
+
+.product:hover .product-img {
+    transform: scale(1.04);
+    filter: brightness(1.08);
+}
+
+.product-info h3 {
+    transition:
+        color .25s ease,
+        transform .25s ease;
+}
+
+.product:hover h3 {
+    color: #b58a62;
+    transform: translateX(4px);
+}
+
+/* Add to cart */
+
+.add-btn {
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+.add-btn:hover {
+    background: #b58a62;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,.18);
+}
+
+.add-btn:active {
+    transform: scale(.96);
+}
+
+/* Cart */
+
+.cart-item {
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.cart-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.cart-img {
+    transition: transform .4s ease;
+}
+
+.cart-item:hover .cart-img {
+    transform: scale(1.05);
+}
+
+.quantity button {
+    transition:
+        background .2s ease,
+        color .2s ease,
+        transform .2s ease;
+}
+
+.quantity button:hover {
+    background: #111;
+    color: white;
+}
+
+.quantity button:active {
+    transform: scale(.8);
+}
+
+.remove {
+    transition:
+        color .2s ease,
+        transform .2s ease;
+}
+
+.remove:hover {
+    color: #d00;
+    transform: translateX(3px);
+}
+
+/* Summary */
+
+.summary {
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+.summary:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.08);
+}
+
+.checkout {
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+.checkout:hover {
+    background: #b58a62;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(181,138,98,.3);
+}
+
+/* Profile */
+
+.profile-card {
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.08);
+}
+
+.avatar {
+    transition:
+        transform .4s ease,
+        background .3s ease,
+        box-shadow .3s ease;
+}
+
+.avatar:hover {
+    transform: rotate(-6deg) scale(1.08);
+    background: #b58a62;
+    box-shadow: 0 10px 25px rgba(181,138,98,.3);
+}
+
+.form-group input,
+.form-group textarea {
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease,
+        transform .25s ease;
+}
+
+.form-group input:hover,
+.form-group textarea:hover {
+    border-color: #b58a62;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #111;
+    box-shadow: 0 0 0 3px rgba(181,138,98,.12);
+    transform: translateY(-2px);
+}
+
+.save-btn {
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+.save-btn:hover {
+    background: #b58a62;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(181,138,98,.25);
+}
+
+/* Order */
+
+.order {
+    transition:
+        background .3s ease,
+        transform .3s ease;
+}
+
+.order:hover {
+    background: #faf7f2;
+    transform: translateX(5px);
+}
+
+/* Cart number */
+
+.cart-pop {
+    animation: cartPop .45s ease;
+}
+
+@keyframes cartPop {
+
+    0% {
+        transform: scale(1);
+    }
+
+    35% {
+        transform: scale(1.5);
+    }
+
+    70% {
+        transform: scale(.8);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+/* Toast */
+
+.toast.show {
+    animation: toastIn .35s ease;
+}
+
+@keyframes toastIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+
+}
